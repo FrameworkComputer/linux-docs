@@ -239,6 +239,7 @@ def detect_gpus() -> list[GPUInfo]:
     - "VGA compatible controller" (class 0300) → integrated if a 3D controller
       is also present, otherwise use vendor heuristics
     - NVIDIA → always discrete on Framework hardware
+    - AMD → discrete if amdgpu exposes board_info, which it hides on APUs
     
     Driver detection via lshw -C display (configuration: driver=X).
     """
@@ -281,6 +282,8 @@ def detect_gpus() -> list[GPUInfo]:
         if '3D controller' in e['class']:
             is_discrete = True
         elif vendor == 'NVIDIA':
+            is_discrete = True
+        elif Path(f"/sys/bus/pci/devices/0000:{e['pci_id']}/board_info").exists():
             is_discrete = True
         elif has_3d_controller:
             is_discrete = False
