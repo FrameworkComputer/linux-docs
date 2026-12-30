@@ -9,9 +9,10 @@
 
 ## During Installation
 - Choose a passphrase you can type on **both** US‑QWERTY *and* your local layout, **or**  
-- Use only **A–Z** and **0–9** (keys that do not change position).
+- Use only **A–Z** and **0–9**, if your layout has them where US‑QWERTY does. Some layouts don't:
+  - QWERTZ (German, Swiss, Czech) swaps **Y** and **Z**; AZERTY (French, Belgian) moves **A**, **Q**, **W**, **Z** and **M**; AZERTY and Czech need **Shift** for numbers; layouts with another alphabet (Greek, Cyrillic) or letter order (Dvorak) differ more.
 
-> 💡 **Simplest solution:** use a passphrase made **only** of letters A–Z and/or numbers 0–9. These keys map the same on nearly every layout and will always work at the unlock prompt.
+> 💡 **Simplest solution:** use a passphrase made **only** of letters A–Z and/or numbers 0–9. On a layout that keeps these keys where US‑QWERTY has them, they work at the unlock prompt.
 
 ---
 
